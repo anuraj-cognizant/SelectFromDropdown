@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-10T11:14:18 IST" name="Default suite" finished-at="2026-04-10T11:15:01 IST" duration-ms="43293">
+    <groups>
+    </groups>
+    <test started-at="2026-04-10T11:14:18 IST" name="Default test" finished-at="2026-04-10T11:15:01 IST" duration-ms="43293">
+      <class name="tests.TestApplication">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:18 IST" name="setUp" finished-at="2026-04-10T11:14:36 IST" duration-ms="18641" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="createNewAccountTest()[pri:0, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:36 IST" name="createNewAccountTest" finished-at="2026-04-10T11:14:38 IST" duration-ms="1205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createNewAccountTest -->
+        <test-method signature="enterNameTest()[pri:1, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:38 IST" name="enterNameTest" finished-at="2026-04-10T11:14:38 IST" duration-ms="736" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterNameTest -->
+        <test-method signature="enterSurnameTest()[pri:2, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:38 IST" name="enterSurnameTest" finished-at="2026-04-10T11:14:39 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterSurnameTest -->
+        <test-method signature="enterDayTest()[pri:3, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:39 IST" name="enterDayTest" finished-at="2026-04-10T11:14:45 IST" duration-ms="6341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterDayTest -->
+        <test-method signature="enterMonthTest()[pri:4, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:45 IST" name="enterMonthTest" finished-at="2026-04-10T11:14:49 IST" duration-ms="4438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterMonthTest -->
+        <test-method signature="enterYearTest()[pri:5, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:49 IST" name="enterYearTest" finished-at="2026-04-10T11:14:51 IST" duration-ms="1759" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterYearTest -->
+        <test-method signature="selectGenderTest()[pri:6, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:51 IST" name="selectGenderTest" finished-at="2026-04-10T11:14:51 IST" duration-ms="294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectGenderTest -->
+        <test-method signature="enterNumberTest()[pri:7, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:51 IST" name="enterNumberTest" finished-at="2026-04-10T11:14:52 IST" duration-ms="171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterNumberTest -->
+        <test-method signature="enterPasswordTest()[pri:8, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:52 IST" name="enterPasswordTest" finished-at="2026-04-10T11:14:52 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterPasswordTest -->
+        <test-method signature="submitDetailsTest()[pri:9, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:52 IST" name="submitDetailsTest" finished-at="2026-04-10T11:14:52 IST" duration-ms="212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitDetailsTest -->
+        <test-method signature="getErrorMessageTest()[pri:10, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:52 IST" name="getErrorMessageTest" finished-at="2026-04-10T11:14:52 IST" duration-ms="106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getErrorMessageTest -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:tests.TestApplication@7e6f74c]" started-at="2026-04-10T11:14:52 IST" name="afterTest" finished-at="2026-04-10T11:15:01 IST" duration-ms="8719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- tests.TestApplication -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

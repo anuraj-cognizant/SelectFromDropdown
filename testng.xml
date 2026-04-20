@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Default suite" guice-stage="DEVELOPMENT" parallel="tests" thread-count="2" >
+  <test  name="test1" verbose="2">
+  		<parameter name="browser" value="chrome"></parameter>
+    <classes>
+      <class name="TestApplication"/>
+    </classes>
+  </test> <!-- Default test -->
+  
+  <test  name="test2" verbose="2">
+  		<parameter name="browser" value="edge"></parameter>
+    <classes>
+      <class name="TestApplication"/>
+    </classes>
+  </test> <!-- Default test -->
+  
+    
+
+</suite> <!-- Default suite -->
